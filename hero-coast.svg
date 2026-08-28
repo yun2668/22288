@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#65c7f7"/><stop offset="1" stop-color="#dff7ff"/></linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#138ec9"/><stop offset="1" stop-color="#46c6cf"/></linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e7d87"/><stop offset="1" stop-color="#364750"/></linearGradient>
+</defs>
+<rect width="1600" height="720" fill="url(#sky)"/>
+<circle cx="1340" cy="115" r="64" fill="#fff1a8" opacity=".85"/>
+<g fill="#fff" opacity=".85"><ellipse cx="260" cy="125" rx="115" ry="42"/><ellipse cx="350" cy="135" rx="95" ry="35"/><ellipse cx="1000" cy="95" rx="125" ry="38"/><ellipse cx="1110" cy="105" rx="92" ry="30"/></g>
+<path d="M0 340 C250 300 500 315 740 345 C920 370 1090 355 1600 300 L1600 720 L0 720Z" fill="url(#sea)"/>
+<path d="M730 330 C820 355 880 390 930 440 C1010 520 1110 580 1600 610 L1600 720 L860 720 C820 620 790 520 770 440 C755 390 745 355 730 330Z" fill="#efe0b6"/>
+<path d="M780 315 C840 365 875 420 900 480 C940 580 1030 645 1580 690 L1600 720 L930 720 C860 590 830 470 780 315Z" fill="url(#road)"/>
+<path d="M820 350 C860 420 890 500 930 590" stroke="#f8f4df" stroke-width="8" stroke-dasharray="30 28" fill="none"/>
+<path d="M720 318 C830 300 940 285 1100 300 C1260 315 1420 300 1600 250 L1600 395 C1410 420 1260 430 1090 405 C940 385 835 365 720 350Z" fill="#7dc96b"/>
+<g stroke="#1c5c74" stroke-width="10" fill="none"><path d="M1180 260 V150 H1325"/><path d="M1215 150 L1270 220"/><path d="M1370 255 V135 H1510"/><path d="M1400 135 L1450 210"/></g>
+<g stroke="#1c5c74" stroke-width="5"><path d="M1325 150 V260"/><path d="M1510 135 V245"/></g>
+<g transform="translate(1030 410)"><path d="M0 78 H360 L320 130 H55Z" fill="#154d6f"/><rect x="80" y="22" width="170" height="60" rx="8" fill="#f3f7f9"/><rect x="95" y="0" width="50" height="28" fill="#ffffff"/><g fill="#ef6b55"><rect x="162" y="28" width="58" height="34"/><rect x="224" y="28" width="58" height="34"/></g></g>
+<g transform="translate(1010 555)"><rect x="0" y="0" width="165" height="68" rx="8" fill="#ffffff"/><rect x="165" y="18" width="72" height="50" rx="8" fill="#2276a3"/><rect x="183" y="27" width="34" height="20" fill="#bfe9fb"/><circle cx="45" cy="72" r="18" fill="#263640"/><circle cx="195" cy="72" r="18" fill="#263640"/></g>
+<g transform="translate(1180 545)"><rect width="310" height="105" rx="28" fill="#ffffff" opacity=".93"/><circle cx="58" cy="52" r="30" fill="#0aa07c"/><text x="58" y="63" text-anchor="middle" font-size="28" fill="#fff" font-family="sans-serif" font-weight="700">61</text><text x="105" y="48" font-size="25" fill="#124a6b" font-family="sans-serif" font-weight="700">西濱海岸空維區</text><text x="105" y="77" font-size="18" fill="#4f6f7d" font-family="sans-serif">臺北港・八里・林口沿線</text></g>
+</svg>
